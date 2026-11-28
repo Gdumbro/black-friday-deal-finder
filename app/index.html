@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026: 52 verified deals, checked today</title>
+<meta name="description" content="52 real Black Friday 2026 deals from Amazon, Best Buy, Target and Walmart. Every price checked Nov 28, 2026, with an honest verdict on each deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23f5a623'/%3E%3Ccircle cx='8' cy='8' r='3' fill='%2316181d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-name">DealHound</span>
+      <span class="brand-tag">BLACK FRIDAY 2026</span>
+    </div>
+    <div class="checked-badge">✓ Prices checked <strong>Nov 28, 2026</strong></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Black Friday deals, <em>actually verified</em>.</h1>
+    <p class="hero-sub">52 real deals from 4 stores. Every price was checked today in a roundup that
+    names the store — and every deal carries an honest verdict: new low, strong, or routine.
+    No inflated “was” prices, no made-up discounts.</p>
+    <div class="stats" id="stats">
+      <div class="stat"><span class="stat-num" id="stat-deals">52</span><span class="stat-label">verified deals</span></div>
+      <div class="stat"><span class="stat-num">4</span><span class="stat-label">stores</span></div>
+      <div class="stat"><span class="stat-num" id="stat-newlows">7</span><span class="stat-label">new lows</span></div>
+      <div class="stat"><span class="stat-num" id="stat-savings">$0</span><span class="stat-label">total savings</span></div>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="search" type="search" placeholder="Search a product — try “AirPods” or “TV”…" autocomplete="off">
+    <div class="chip-row" id="cat-chips" role="group" aria-label="Category"></div>
+    <div class="control-row">
+      <label>Store
+        <select id="store-filter">
+          <option value="">All stores</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Target</option>
+          <option>Walmart</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="discount-filter">
+          <option value="">Any discount</option>
+          <option value="50">50% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="15">15% off or more</option>
+        </select>
+      </label>
+      <label>Verdict
+        <select id="verdict-filter">
+          <option value="">Any verdict</option>
+          <option value="new-low">New lows only</option>
+          <option value="strong">Strong or better</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount %</option>
+          <option value="savings">Biggest $ savings</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+          <option value="newlow">New lows first</option>
+        </select>
+      </label>
+    </div>
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+  </section>
+
+  <section id="deal-grid" class="grid" aria-label="Deals"></section>
+
+  <section id="compare" class="compare">
+    <h2>Price Wars — same product, best price wins</h2>
+    <p class="section-sub">Six products sold at two or more stores. We line the prices up so you can see
+    who actually wins — no guessing, no “was” games.</p>
+    <div id="compare-rows"></div>
+  </section>
+
+  <section class="method">
+    <h2>How every price was checked</h2>
+    <ol>
+      <li><strong>Read live, Nov 28, 2026.</strong> Each price comes from a deal roundup published or
+      updated Nov 27–28, 2026 that names the store — The Shortcut, Thurrott, 9to5Toys,
+      TradingView/Benzinga, FINCHANNEL, DealNews, or a live on-store check from Nov 27.</li>
+      <li><strong>No stale prices.</strong> Nothing here is priced from before the sale opened.
+      Sale windows: Amazon Nov 19–30, Best Buy Nov 19–28, Target Nov 22–29, Walmart Nov 23–29.</li>
+      <li><strong>Discount math is exact.</strong> The % shown always equals (was − sale) ÷ was.
+      “Was” is the store’s listed regular price; where it is a launch MSRP we say so on the card.</li>
+      <li><strong>Honest verdicts.</strong> “New low” only when a source calls it an all-time low.
+      Small cuts on hot items are labelled routine, not hyped.</li>
+    </ol>
+    <p class="method-note">Prices change fast on Black Friday — the “View at store” link goes to the
+    store’s own search for that exact product, so you can confirm the price before you buy.
+    DealHound takes no commission and runs no affiliate links.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <strong>DealHound</strong> — Black Friday 2026 · 52 deals checked Nov 28, 2026 · Prices may change; verify at the store.
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
